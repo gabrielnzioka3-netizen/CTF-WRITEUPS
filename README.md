@@ -9,7 +9,7 @@ followed by **Summary**, **Solution** and **Flag** sections.
 | BSides Algiers 2026 | pwn | The BSides Secret | solved | [bsides-secret](bsides-secret/writeup.md) |
 | BSides Algiers 2026 | misc | Shellbox | solved | [shellbox](shellbox/writeup.md) |
 | Shellmates CTF | misc | Pickle Forge | solved | [pickle-forge](pickle-forge/writeup.md) |
-| BSides Algiers 2026 | pwn | sstvDecoder | WIP - vuln found | [sstv-decoder](sstv-decoder/writeup.md) |
+| BSides Algiers 2026 | pwn | sstvDecoder | exploit works locally, remote WIP | [sstv-decoder](sstv-decoder/writeup.md) |
 | BSides Algiers 2026 | crypto | Silicon Wrapped | WIP - analysis | [silicon-wrapped](silicon-wrapped/writeup.md) |
 | BSides Algiers 2026 | crypto | Non-Aligned Resonance | WIP - analysis | [non-aligned-resonance](non-aligned-resonance/writeup.md) |
 
