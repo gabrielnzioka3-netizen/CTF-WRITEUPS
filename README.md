@@ -14,3 +14,9 @@ followed by **Summary**, **Solution** and **Flag** sections.
 | BSides Algiers 2026 | crypto | Non-Aligned Resonance | WIP - analysis | [non-aligned-resonance](non-aligned-resonance/writeup.md) |
 
 Each folder contains a `writeup.md` and, where applicable, the solve script used.
+
+## Collected writeups
+
+Third-party writeup collections kept for reference, with attribution:
+
+- [`collected/nova-creme-CTF-Writeups/`](collected/nova-creme-CTF-Writeups/) - 61 challenges across TVX CTF, InIt CTF, NexPloit CTF, PWNZONE-26/SAFCTF, Martina CTF 2026, niteCTF 2026, BSides Algiers 2026 and Backdoor CTF 2026, by [nova-creme](https://github.com/nova-creme). All content belongs to its original author.
