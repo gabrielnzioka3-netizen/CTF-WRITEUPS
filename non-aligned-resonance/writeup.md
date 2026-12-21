@@ -57,10 +57,22 @@ This recovers 12650 values in `[0, q)`, verified. The matrix rows come from
 
 ### Step 3: solve LWE
 
-We know `b = A*s + e (mod q)` with `n=22`, `m=12650`, `q=2^22-129`, and a small
-error distribution (`d=4`). A standard primal lattice attack with a 22-dim
-embedding is feasible with fpylll/BKZ. The secret `s` is the first piece of the
-stage-1 context.
+We know `b = A*s + e (mod q)` with `n=22`, `m=12650`, `q=2^22-129`, and `d=4`.
+The meaning of `d` is not documented, so I tested the two natural readings:
+
+- **`d` = number of non-zero error entries.** RANSAC over random 22-row
+  subsystems (200 trials) never produced a solution with fewer than 8 non-zero
+  residuals, although with 4 sparse errors a clean subsystem has probability
+  ~0.993 per trial. Rule out.
+- **`d` = error bound, `|e| <= 4`.** I built the CVP lattice
+  `L = A*Z^n + q*Z^m` and ran LLL + Babai (and a Kannan embedding) on
+  `m = 26..40` rows with sympy. Synthetic instances with a known `|e| <= 4`
+  were not recovered either, so the current reduction is too weak (LLL only,
+  no BKZ) rather than the hypothesis being disproven - the lattice is dense
+  because the secret `s` is not small.
+
+A stronger reduction (BKZ via fpylll) is the next step; the secret `s` is the
+first piece of the stage-1 context.
 
 ### Step 4: the ACD puzzle
 
